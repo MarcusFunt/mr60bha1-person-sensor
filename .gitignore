@@ -1,0 +1,5 @@
+.pio/
+.codex-tmp/
+vendor/
+include/secrets.h
+arduino/mr60bha1_presence_mqtt/secrets.h

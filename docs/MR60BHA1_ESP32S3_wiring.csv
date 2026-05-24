@@ -1,0 +1,7 @@
+ESP32-S3 pin,MR60BHA1 pin,Wire purpose,Notes
+5V or VBUS,Interface 1 Pin 1 5V,Sensor power,Use only if the ESP32-S3 board can supply at least 150 mA plus margin
+GND,Interface 1 Pin 2 GND,Common ground,Required even with an external 5 V radar supply
+GPIO17,Interface 1 Pin 3 RX,ESP32-S3 UART TX to radar UART RX,Build flag MR60_UART_TX_PIN
+GPIO16,Interface 1 Pin 4 TX,ESP32-S3 UART RX from radar UART TX,Build flag MR60_UART_RX_PIN
+No connection,Interface 1 S1 and S2,Not used for firmware update,Leave disconnected
+No connection,Interface 2 SWD/SWC,Not used by this USB serial bridge,Use only for J-Link/SWD recovery flashing
